@@ -1,0 +1,14 @@
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/bin/Debug/net9.0/NumbersGame
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/bin/Debug/net9.0/NumbersGame.deps.json
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/bin/Debug/net9.0/NumbersGame.runtimeconfig.json
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/bin/Debug/net9.0/NumbersGame.dll
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/bin/Debug/net9.0/NumbersGame.pdb
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.AssemblyInfoInputs.cache
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.AssemblyInfo.cs
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.csproj.CoreCompileInputs.cache
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.dll
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/refint/NumbersGame.dll
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.pdb
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/NumbersGame.genruntimeconfig.cache
+/Users/codayawahmed/Desktop/Chas Academy/NumbersGame/NumbersGame/obj/Debug/net9.0/ref/NumbersGame.dll
